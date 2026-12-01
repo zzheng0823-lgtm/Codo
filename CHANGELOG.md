@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **.deb and .rpm packages** for Linux x64 and arm64 with every release: `codo_<version>_amd64.deb`, `codo_<version>_arm64.deb`, `codo-<version>-1.x86_64.rpm` and `codo-<version>-1.aarch64.rpm`, plus the same files under stable names (`codo_amd64.deb`, `codo.x86_64.rpm`, ...) for `releases/latest/download` links. They install the single file to `/usr/bin/codo` and are listed in `SHA256SUMS`. Built with nfpm from `packaging/nfpm/nfpm.yaml`; CI installs them with apt on Debian 12 and Ubuntu 24.04 and with dnf on Fedora.
+
 ## 0.32.8
 
 - **Tab completion in the shell.** `codo completion bash|zsh|fish` prints a completion script for the top level commands and a few subcommands (`work`, `team`, `login`, `lang`, `update`). Add it once, for example `codo completion zsh > ~/.zfunc/_codo`. It also covers the old names `domaai` and `doma`.
